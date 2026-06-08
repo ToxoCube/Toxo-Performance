@@ -97,7 +97,7 @@ Carefully selected and documented optimizations across:
 ## 🚀 Getting Started
 
 1. Download `Toxo Performance.exe`
-2. Launch the application
+2. Launch the application as administrator
 3. Let Toxo scan your system
 4. Review recommendations
 5. Run a baseline benchmark
